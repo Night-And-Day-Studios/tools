@@ -3,7 +3,7 @@ name = "be0olej/networking"
 description = "simple networking solution/wrapper"
 license = "MIT"
 authors = ["Night, and Day Studios","Bennet Orwell"]
-version = "0.0.2"
+version = "0.0.3"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 
