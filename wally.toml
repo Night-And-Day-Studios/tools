@@ -3,11 +3,10 @@ name = "be0olej/networking"
 description = "simple networking solution/wrapper"
 license = "MIT"
 authors = ["Night, and Day Studios","Bennet Orwell"]
-version = "0.0.5"
+version = "0.1.0"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 
-exclude = ["build/", "docs/", "moonwave.toml", ".gitignore"]
-include = ["src/"]
+exclude = ["build", "docs", "moonwave.toml", ".gitignore"]
 
 [dependencies]
