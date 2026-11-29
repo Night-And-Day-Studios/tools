@@ -1,0 +1,17 @@
+title = "Networking"
+gitRepoUrl = "https://github.com/be0olej/networking"
+gitSourceBranch = "main"
+
+classOrder = [
+	"Networking",
+	"Events",
+	"Functions",
+]
+
+[home]
+enabled = true
+includeReadme = false
+
+[docusaurus]
+url = "https://be0olej.github.io"
+baseUrl = "/Networking/"
