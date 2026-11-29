@@ -14,4 +14,4 @@ includeReadme = false
 
 [docusaurus]
 url = "https://be0olej.github.io"
-baseUrl = "/Networking/"
+baseUrl = "/networking/"
