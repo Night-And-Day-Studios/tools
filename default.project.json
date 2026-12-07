@@ -1,0 +1,15 @@
+{
+  "name": "tools",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Packages": {
+        "$className": "Folder",
+        "Networking": {
+          "$path": "roblox/networking/src"
+        }
+      }
+    }
+  }
+}

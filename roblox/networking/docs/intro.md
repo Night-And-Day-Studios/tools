@@ -8,7 +8,7 @@ Add to your `wally.toml`:
 
 ```toml
 [dependencies]
-Net = "be0olej/networking@0.0.3"
+Networking = "be0olej/networking@0.1.0"
 ```
 
 Then run `wally install`.
@@ -25,5 +25,5 @@ hello:Connect(function(player, message)
 end)
 
 -- Client
-Networking:RemoteEvent("hello"):FireServer("hi!")
+Networking:RemoteEvent("hello"):Fire("hi!")
 ```
